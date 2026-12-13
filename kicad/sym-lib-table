@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "agrismart")(type "KiCad")(uri "${KIPRJMOD}/agrismart.kicad_sym")(options "")(descr "Symboles du projet AgriSmart"))
+)

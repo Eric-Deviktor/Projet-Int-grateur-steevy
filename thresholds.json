@@ -1,0 +1,29 @@
+{
+  "updated_at": "2026-12-09T08:28:59.600123+00:00",
+  "thresholds": {
+    "humidity": {
+      "min": 30.0,
+      "max": 80.0
+    },
+    "air_humidity": {
+      "min": 40.0,
+      "max": 80.0
+    },
+    "temperature": {
+      "min": 15.0,
+      "max": 35.0
+    },
+    "co2": {
+      "min": null,
+      "max": 1000.0
+    },
+    "luminosity": {
+      "min": 200.0,
+      "max": null
+    },
+    "water_level": {
+      "min": 20.0,
+      "max": null
+    }
+  }
+}
